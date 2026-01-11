@@ -1,0 +1,70 @@
+body {
+  background: #141E30; 
+background: -webkit-linear-gradient(to right, #243B55, #141E30);
+background: linear-gradient(to right, #243B55, #141E30); 
+}
+
+footer {
+  background-color: rgba(245, 245, 245, 0.11);
+}
+
+.navbar {
+  background: linear-gradient(to right, #243B55, #354f80); 
+}
+
+.productCard:hover {
+  cursor: pointer;
+  background: linear-gradient(to bottom, #1e4f9e93, #123c7e88); 
+}
+.productCard{
+  transition: all ease-in-out .3s;
+  background: #373B44; 
+  background: -webkit-linear-gradient(to bottom, #4286f4, #373B44);
+  background: linear-gradient(to bottom, #2758a757, #123c7e88); 
+  
+  border: none;
+}
+.productCard:hover img{
+  transform: scale(1.15);
+}
+
+.productCard img {
+  transition: all ease-in-out .3s;
+}
+
+.productCardDetails{
+  background: linear-gradient(to bottom, #2758a757, #123c7e88);
+  color: white !important;
+}
+
+.price {
+  color: gold !important;
+}
+
+.btn-atc {
+  background-color: #0d6efd ;
+  color: #ffffff;
+  border: none;
+  padding: 10px 26px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: .3s;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.btn-atc:hover {
+  background-color: #11469b;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+  transform: translateY(-1px);
+} 
+
+
+
+
+.clipLoaderDiv{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
